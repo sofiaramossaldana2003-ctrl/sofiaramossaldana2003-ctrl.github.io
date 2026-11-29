@@ -593,56 +593,23 @@
     <div class="container">
       <div class="section-header">
         <div>
-          <span class="section-tag">Featured Insights & Engineering Cases</span>
+          <span class="section-tag" data-es="Casos de Ingeniería e Insights Destacados" data-en="Featured Insights & Engineering Cases">Casos de Ingeniería e Insights Destacados</span>
           <h2 data-es="Proyectos y Arquitecturas Seleccionadas" data-en="Selected Engineering Architectures & Cases">Proyectos y Arquitecturas Seleccionadas</h2>
         </div>
         <div class="filter-bar">
           <button class="filter-btn active" data-filter="all" data-es="Todos" data-en="All">Todos</button>
-          <button class="filter-btn" data-filter="data" data-es="Data & SAR" data-en="Data & SAR">Data & SAR</button>
-          <button class="filter-btn" data-filter="netdev" data-es="NetDevOps & Cloud" data-en="NetDevOps & Cloud">NetDevOps & Cloud</button>
+          <button class="filter-btn" data-filter="data" data-es="Data & IA" data-en="Data & AI">Data & IA</button>
+          <button class="filter-btn" data-filter="netdev" data-es="Redes IP & Automatización" data-en="IP Networks & Automation">Redes IP & Automatización</button>
           <button class="filter-btn" data-filter="optical" data-es="Óptica & Carrier" data-en="Optical & Carrier">Óptica & Carrier</button>
         </div>
       </div>
 
       <div class="cases-grid">
-        <!-- Caso 1 -->
+
+        <!-- Caso 1: Brecha digital -->
         <article class="case-card" data-category="data">
           <div>
-            <div class="case-category">Remote Sensing · SAR & Deep Learning</div>
-            <h3 data-es="Detección de embarcaciones sin AIS frente a Chimbote con imágenes radar Sentinel-1 GRD" data-en="Non-AIS Vessel Detection off Chimbote Using Sentinel-1 GRD SAR Imagery">
-              Detección de embarcaciones sin AIS frente a Chimbote con imágenes radar Sentinel-1 GRD
-            </h3>
-            <p data-es="Arquitectura de procesamiento geoespacial para identificar actividad marítima no reportada en el litoral peruano, integrando calibración radiométrica, filtrado speckle y reducción de falsas alarmas." data-en="Geospatial processing pipeline to identify unreported maritime activity off the Peruvian coast, integrating radiometric calibration, speckle filtering, and false-alarm reduction.">
-              Arquitectura de procesamiento geoespacial para identificar actividad marítima no reportada en el litoral peruano, integrando calibración radiométrica, filtrado speckle y reducción de falsas alarmas.
-            </p>
-            <div class="case-impact">
-              <strong>Stack:</strong> Copernicus Sentinel-1 (VV/VH), QGIS, Python (GeoPandas, PyTorch/ML).
-            </div>
-          </div>
-          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" class="case-link" data-es="Ver arquitectura y repositorio &rarr;" data-en="View architecture & repository &rarr;">Ver arquitectura y repositorio &rarr;</a>
-        </article>
-
-        <!-- Caso 2 -->
-        <article class="case-card" data-category="netdev">
-          <div>
-            <div class="case-category">Network Automation · NetDevOps</div>
-            <h3 data-es="Red empresarial autorreparable con telemetría SNMPv3 y remediación automatizada" data-en="Self-Healing Enterprise Branch Network with SNMPv3 Telemetry & Automated Remediation">
-              Red empresarial autorreparable con telemetría SNMPv3 y remediación automatizada
-            </h3>
-            <p data-es="Simulación multisucursal con enrutamiento dinámico OSPF, contenedores Docker y scripts en Python que detectan fallos de enlace en tiempo real y ejecutan conmutación automática." data-en="Multi-branch topology simulation featuring OSPF dynamic routing, Docker containers, and Python scripts that detect link failures in real time and execute automated failover.">
-              Simulación multisucursal con enrutamiento dinámico OSPF, contenedores Docker y scripts en Python que detectan fallos de enlace en tiempo real y ejecutan conmutación automática.
-            </p>
-            <div class="case-impact">
-              <strong>Stack:</strong> GNS3, Python (Netmiko), SNMPv3 Traps, OSPF, Docker.
-            </div>
-          </div>
-          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" class="case-link" data-es="Revisar topología y código &rarr;" data-en="Inspect topology & code &rarr;">Revisar topología y código &rarr;</a>
-        </article>
-
-        <!-- Caso 3 -->
-        <article class="case-card" data-category="data">
-          <div>
-            <div class="case-category">Geospatial Data Analytics · Public Policy</div>
+            <div class="case-category" data-es="Analítica Geoespacial · Política Pública" data-en="Geospatial Data Analytics · Public Policy">Analítica Geoespacial · Política Pública</div>
             <h3 data-es="Análisis geoespacial de la brecha de conectividad fija a nivel distrital en el Perú" data-en="District-Level Geospatial Analysis of Peru's Fixed Internet Connectivity Divide">
               Análisis geoespacial de la brecha de conectividad fija a nivel distrital en el Perú
             </h3>
@@ -653,30 +620,30 @@
               <strong>Stack:</strong> OSIPTEL & INEI Open Data, Python (Pandas, GeoPandas, Folium).
             </div>
           </div>
-          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" class="case-link" data-es="Explorar mapa y código &rarr;" data-en="Explore map & code &rarr;">Explorar mapa y código &rarr;</a>
+          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" rel="noopener noreferrer" class="case-link" data-es="Explorar mapa y código &rarr;" data-en="Explore map & code &rarr;">Explorar mapa y código &rarr;</a>
         </article>
 
-        <!-- Caso 4 -->
-        <article class="case-card" data-category="optical">
+        <!-- Caso 2: Wood Classifier -->
+        <article class="case-card" data-category="data">
           <div>
-            <div class="case-category">Optical Access · Carrier Operations</div>
-            <h3 data-es="Herramienta de aprovisionamiento CLI automatizado para OLTs Huawei MA5800" data-en="Automated CLI Provisioning Tool for Huawei MA5800 FTTH GPON OLTs">
-              Herramienta de aprovisionamiento CLI automatizado para OLTs Huawei MA5800
+            <div class="case-category" data-es="Visión por Computador · Deep Learning" data-en="Computer Vision · Deep Learning">Visión por Computador · Deep Learning</div>
+            <h3 data-es="Clasificador de madera con redes neuronales convolucionales (95 % de exactitud en validación)" data-en="Timber Classifier with Convolutional Neural Networks (95% Validation Accuracy)">
+              Clasificador de madera con redes neuronales convolucionales (95 % de exactitud en validación)
             </h3>
-            <p data-es="Motor basado en reglas para generar scripts de configuración GPON en escenarios empresariales QinQ y no-QinQ, estandarizando despliegues y eliminando errores de sintaxis manual." data-en="Rule-based provisioning engine generating GPON configuration scripts for enterprise QinQ and non-QinQ scenarios, standardizing deployments and eliminating manual CLI syntax errors.">
-              Motor basado en reglas para generar scripts de configuración GPON en escenarios empresariales QinQ y no-QinQ, estandarizando despliegues y eliminando errores de sintaxis manual.
+            <p data-es="Modelo CNN para clasificar tipos de madera, con balanceo del conjunto de datos y técnicas de optimización para mejorar la generalización. Proyecto grupal, 2025." data-en="CNN model for timber classification, applying dataset balancing and optimisation techniques to improve generalisation. Group project, 2025.">
+              Modelo CNN para clasificar tipos de madera, con balanceo del conjunto de datos y técnicas de optimización para mejorar la generalización. Proyecto grupal, 2025.
             </p>
             <div class="case-impact">
-              <strong>Stack:</strong> FTTH/GPON, VLAN QinQ, Excel VBA, Carrier Pre-Sales.
+              <strong>Stack:</strong> Python, TensorFlow, OpenCV.
             </div>
           </div>
-          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" class="case-link" data-es="Ver flujo de aprovisionamiento &rarr;" data-en="View provisioning workflow &rarr;">Ver flujo de aprovisionamiento &rarr;</a>
+          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" rel="noopener noreferrer" class="case-link" data-es="Ver modelo y resultados &rarr;" data-en="View model & results &rarr;">Ver modelo y resultados &rarr;</a>
         </article>
 
-        <!-- Caso 5 -->
+        <!-- Caso 3: Enlaces ópticos -->
         <article class="case-card" data-category="optical">
           <div>
-            <div class="case-category">Photonics & Optical Systems</div>
+            <div class="case-category" data-es="Fotónica y Sistemas Ópticos" data-en="Photonics & Optical Systems">Fotónica y Sistemas Ópticos</div>
             <h3 data-es="Evaluación de degradación de señal y BER en enlaces ópticos de 10 Gbps" data-en="Signal Degradation & BER Evaluation in 10 Gbps Point-to-Point Optical Links">
               Evaluación de degradación de señal y BER en enlaces ópticos de 10 Gbps
             </h3>
@@ -687,28 +654,67 @@
               <strong>Stack:</strong> OptiSystem, Eye Diagrams, Q-Factor, Optical Communications.
             </div>
           </div>
-          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" class="case-link" data-es="Consultar resultados &rarr;" data-en="Review simulation results &rarr;">Consultar resultados &rarr;</a>
+          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" rel="noopener noreferrer" class="case-link" data-es="Consultar resultados &rarr;" data-en="Review simulation results &rarr;">Consultar resultados &rarr;</a>
         </article>
 
-        <!-- Caso 6 -->
-        <article class="case-card" data-category="data">
+        <!-- Caso 4: PRÓXIMAMENTE – DWDM con GNPy -->
+        <article class="case-card" data-category="optical">
           <div>
-            <div class="case-category">Customer Analytics · Machine Learning</div>
-            <h3 data-es="Modelo predictivo de Churn y Next Best Offer para servicios de telecomunicaciones" data-en="Predictive Churn & Next Best Offer Modeling Pipeline for Telecom Services">
-              Modelo predictivo de Churn y Next Best Offer para servicios de telecomunicaciones
+            <div class="case-category" data-es="Transporte Óptico · DWDM" data-en="Optical Transport · DWDM">Transporte Óptico · DWDM</div>
+            <span class="case-status" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
+            <h3 data-es="Planificación de un enlace DWDM de larga distancia: OSNR y presupuesto de amplificadores EDFA con GNPy" data-en="Long-Haul DWDM Link Planning: OSNR and EDFA Amplifier Budget with GNPy">
+              Planificación de un enlace DWDM de larga distancia: OSNR y presupuesto de amplificadores EDFA con GNPy
             </h3>
-            <p data-es="Benchmarking de modelos de clasificación (CatBoost, LightGBM, XGBoost) con manejo de desbalanceo de clases para identificar riesgo de fuga y recomendar acciones de retención." data-en="Benchmarking gradient-boosted classifiers (CatBoost, LightGBM, XGBoost) with class-weight smoothing to predict customer churn risk and recommend retention actions.">
-              Benchmarking de modelos de clasificación (CatBoost, LightGBM, XGBoost) con manejo de desbalanceo de clases para identificar riesgo de fuga y recomendar acciones de retención.
+            <p data-es="Modelado de un enlace multicanal en banda C con amplificadores EDFA en cascada, evaluando OSNR/GSNR por canal y el alcance máximo según tramos y potencia de lanzamiento, con la librería de código abierto GNPy." data-en="Modelling of a multi-channel C-band link with cascaded EDFA amplifiers, evaluating per-channel OSNR/GSNR and maximum reach as a function of span length and launch power, using the open-source GNPy library.">
+              Modelado de un enlace multicanal en banda C con amplificadores EDFA en cascada, evaluando OSNR/GSNR por canal y el alcance máximo según tramos y potencia de lanzamiento, con la librería de código abierto GNPy.
             </p>
             <div class="case-impact">
-              <strong>Stack:</strong> Python (scikit-learn, LightGBM, CatBoost), SQL Server.
+              <strong>Stack:</strong> GNPy (Telecom Infra Project), Python, Matplotlib.
             </div>
           </div>
-          <a href="https://github.com/sofiaramossaldana2003-ctrl" target="_blank" class="case-link" data-es="Ver métricas del modelo &rarr;" data-en="View model benchmarks &rarr;">Ver métricas del modelo &rarr;</a>
+          <span class="case-link case-link--pending" data-es="En planificación" data-en="In planning">En planificación</span>
         </article>
+
+        <!-- Caso 5: PRÓXIMAMENTE – FTTH/GPON con datos abiertos -->
+        <article class="case-card" data-category="optical">
+          <div>
+            <div class="case-category" data-es="Acceso Óptico · Planificación de Red" data-en="Optical Access · Network Planning">Acceso Óptico · Planificación de Red</div>
+            <span class="case-status" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
+            <h3 data-es="Diseño de una red FTTH/GPON para un distrito de Lima con datos abiertos y presupuesto óptico" data-en="FTTH/GPON Network Design for a Lima District Using Open Data and Optical Power Budget">
+              Diseño de una red FTTH/GPON para un distrito de Lima con datos abiertos y presupuesto óptico
+            </h3>
+            <p data-es="Dimensionamiento de una red de acceso óptico a partir de densidad de viviendas (INEI) y trazado vial (OpenStreetMap): ubicación de OLT y splitters, topología de distribución y cálculo del presupuesto de potencia según ITU-T G.984." data-en="Sizing of an optical access network from housing density (INEI) and street layout (OpenStreetMap): OLT and splitter placement, distribution topology and optical power budget per ITU-T G.984.">
+              Dimensionamiento de una red de acceso óptico a partir de densidad de viviendas (INEI) y trazado vial (OpenStreetMap): ubicación de OLT y splitters, topología de distribución y cálculo del presupuesto de potencia según ITU-T G.984.
+            </p>
+            <div class="case-impact">
+              <strong>Stack:</strong> INEI & OpenStreetMap, Python (OSMnx, NetworkX, GeoPandas), ITU-T G.984.
+            </div>
+          </div>
+          <span class="case-link case-link--pending" data-es="En planificación" data-en="In planning">En planificación</span>
+        </article>
+
+        <!-- Caso 6: PRÓXIMAMENTE – Laboratorio IP con Containerlab -->
+        <article class="case-card" data-category="netdev">
+          <div>
+            <div class="case-category" data-es="Redes IP · Automatización" data-en="IP Networks · Automation">Redes IP · Automatización</div>
+            <span class="case-status" data-es="Próximamente" data-en="Coming soon">Próximamente</span>
+            <h3 data-es="Laboratorio de red IP reproducible con Containerlab y FRRouting: OSPF, BGP y validación automatizada" data-en="Reproducible IP Network Lab with Containerlab and FRRouting: OSPF, BGP and Automated Validation">
+              Laboratorio de red IP reproducible con Containerlab y FRRouting: OSPF, BGP y validación automatizada
+            </h3>
+            <p data-es="Topología de enrutamiento definida como código con herramientas de código abierto, desplegada con un solo comando, y scripts en Python que verifican vecindades, tablas de rutas y conmutación ante la caída de un enlace." data-en="Routing topology defined as code with open-source tooling, deployed with a single command, plus Python scripts that verify neighbour adjacencies, routing tables and failover after a link failure.">
+              Topología de enrutamiento definida como código con herramientas de código abierto, desplegada con un solo comando, y scripts en Python que verifican vecindades, tablas de rutas y conmutación ante la caída de un enlace.
+            </p>
+            <div class="case-impact">
+              <strong>Stack:</strong> Containerlab, FRRouting, Docker, Python (Netmiko), Git.
+            </div>
+          </div>
+          <span class="case-link case-link--pending" data-es="En planificación" data-en="In planning">En planificación</span>
+        </article>
+
       </div>
     </div>
   </section>
+
 
   <!-- Áreas de Práctica -->
   <section id="capabilities" class="capabilities-section">
